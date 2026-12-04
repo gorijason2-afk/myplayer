@@ -1,7 +1,7 @@
 {
-    "app_version": 25,
+    "app_version": 26,
     "update_link": "https://play.google.com/store/apps/details?id=com.pangeaplayer.app",
-    "show_dialog": false,
+    "show_dialog": true,
     "cancelable": false,
     "dialog_title": "This app is down",
     "dialog_message": "Install our new Video Player to get the best video experience.",
